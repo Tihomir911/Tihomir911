@@ -12,6 +12,7 @@
   🦆 RootDuck — Docker & FastAPI infrastructure project<br>
 </p>
 
+
 <h1 align="center">🚀 Featured Projects</h1>
 
 <table align="center">
