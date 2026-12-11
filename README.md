@@ -14,15 +14,54 @@
 
 <h1 align="center">🚀 Featured Projects</h1>
 
-<p align="center">
-  <a href="https://github.com/Tihomir911/NeuroDigit">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Tihomir911&repo=NeuroDigit&theme=tokyonight" />
-  </a>
+<table align="center">
+  <tr>
+    <td width="33%" valign="top">
+      <h3 align="center">🧠 NeuroDigit</h3>
+      <p align="center">
+        Handwritten Digit Recognition
+      </p>
+      <p align="center">
+        C++ • Machine Learning
+      </p>
+      <p align="center">
+        <a href="https://github.com/Tihomir911/NeuroDigit">
+          <strong>View Repository →</strong>
+        </a>
+      </p>
+    </td>
 
-  <a href="https://github.com/Tihomir911/RootDuck">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Tihomir911&repo=RootDuck&theme=tokyonight" />
-  </a>
-</p>
+    <td width="33%" valign="top">
+      <h3 align="center">🦆 RootDuck</h3>
+      <p align="center">
+        Docker & FastAPI Infrastructure
+      </p>
+      <p align="center">
+        Python • Docker • FastAPI
+      </p>
+      <p align="center">
+        <a href="https://github.com/Tihomir911/RootDuck">
+          <strong>View Repository →</strong>
+        </a>
+      </p>
+    </td>
+
+    <td width="33%" valign="top">
+      <h3 align="center">🌐 DEAD.NET</h3>
+      <p align="center">
+        Network Quality & Speed Map
+      </p>
+      <p align="center">
+        C++ • Networking • Mobile
+      </p>
+      <p align="center">
+        <a href="https://github.com/Tihomir911/dead.net">
+          <strong>View Repository →</strong>
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   Software Developer • Linux Enthusiast • Open Source Learner
