@@ -20,41 +20,6 @@
 
 ---
 
-<h1 align="center">⭐ Featured Projects</h1>
-
-<table align="center">
-  <tr>
-    <td align="center" width="33%">
-      <h3>🧠 NeuroDigit</h3>
-      <p>Handwritten Digit Recognition</p>
-      <p><code>C++</code> <code>Machine Learning</code></p>
-      <a href="https://github.com/Tihomir911/NeuroDigit">
-        <strong>Explore Repository →</strong>
-      </a>
-    </td>
-
-    <td align="center" width="33%">
-      <h3>🦆 RootDuck</h3>
-      <p>Docker &amp; FastAPI Infrastructure</p>
-      <p><code>Python</code> <code>Docker</code> <code>FastAPI</code></p>
-      <a href="https://github.com/Tihomir911/RootDuck">
-        <strong>Explore Repository →</strong>
-      </a>
-    </td>
-
-    <td align="center" width="33%">
-      <h3>🌐 DEAD.NET</h3>
-      <p>Network Quality &amp; Speed Map</p>
-      <p><code>C++</code> <code>Networking</code> <code>Mobile</code></p>
-      <a href="https://github.com/Tihomir911/dead.net">
-        <strong>Explore Repository →</strong>
-      </a>
-    </td>
-  </tr>
-</table>
-
----
-
 <h1 align="center">🛠️ Technologies & Tools</h1>
 
 <h3 align="center">Languages & Web</h3>
