@@ -20,16 +20,14 @@
 
 ---
 
-<h1 align="center"> Featured Projects</h1>
+<h1 align="center">⭐ Featured Projects</h1>
 
 <table align="center">
   <tr>
     <td align="center" width="33%">
       <h3>🧠 NeuroDigit</h3>
       <p>Handwritten Digit Recognition</p>
-      <p>
-        <code>C++</code> <code>Machine Learning</code>
-      </p>
+      <p><code>C++</code> <code>Machine Learning</code></p>
       <a href="https://github.com/Tihomir911/NeuroDigit">
         <strong>Explore Repository →</strong>
       </a>
@@ -37,10 +35,8 @@
 
     <td align="center" width="33%">
       <h3>🦆 RootDuck</h3>
-      <p>Docker & FastAPI Infrastructure</p>
-      <p>
-        <code>Python</code> <code>Docker</code> <code>FastAPI</code>
-      </p>
+      <p>Docker &amp; FastAPI Infrastructure</p>
+      <p><code>Python</code> <code>Docker</code> <code>FastAPI</code></p>
       <a href="https://github.com/Tihomir911/RootDuck">
         <strong>Explore Repository →</strong>
       </a>
@@ -48,10 +44,8 @@
 
     <td align="center" width="33%">
       <h3>🌐 DEAD.NET</h3>
-      <p>Network Quality & Speed Map</p>
-      <p>
-        <code>C++</code> <code>Networking</code> <code>Mobile</code>
-      </p>
+      <p>Network Quality &amp; Speed Map</p>
+      <p><code>C++</code> <code>Networking</code> <code>Mobile</code></p>
       <a href="https://github.com/Tihomir911/dead.net">
         <strong>Explore Repository →</strong>
       </a>
@@ -111,8 +105,4 @@
 
 <p align="center">
   <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMWIyOW1ueTgycjZ0MnBka28zOGUxZm1raTIycThpZ3pwcDA5OGVwdyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/udK21RQeWtaGQ/giphy.gif" width="50%">
-</p>
-
-<p align="center">
-  <sub>Building, learning and exploring technology.</sub>
 </p>
